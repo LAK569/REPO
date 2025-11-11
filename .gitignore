@@ -1,0 +1,8 @@
+*.qcow2 
+*.vmdk 
+pcaps/
+*.pcap
+
+.DS_Store
+EOF
+EOF
